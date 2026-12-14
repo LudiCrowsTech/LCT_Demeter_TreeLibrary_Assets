@@ -1,0 +1,4 @@
+archives/
+library/
+library_SHA256SUMS.txt
+__pycache__/

@@ -1,0 +1,136 @@
+{
+  "assets": [
+    {
+      "asset_id": "snow_02",
+      "kind": "snow",
+      "source": "polyhaven"
+    },
+    {
+      "asset_id": "oak_veneer_02",
+      "kind": "wood",
+      "source": "polyhaven"
+    },
+    {
+      "asset_id": "rough_wood",
+      "kind": "wood",
+      "source": "polyhaven"
+    },
+    {
+      "asset_id": "bark_brown_02",
+      "kind": "bark",
+      "sets": [
+        "bark_set"
+      ],
+      "source": "polyhaven"
+    },
+    {
+      "asset_id": "bark_brown_01",
+      "kind": "bark",
+      "sets": [
+        "bark_set"
+      ],
+      "source": "polyhaven"
+    },
+    {
+      "asset_id": "bark_willow",
+      "kind": "bark",
+      "sets": [
+        "bark_set"
+      ],
+      "source": "polyhaven"
+    },
+    {
+      "asset_id": "bark_willow_02",
+      "kind": "bark",
+      "sets": [
+        "bark_set"
+      ],
+      "source": "polyhaven"
+    },
+    {
+      "asset_id": "pine_bark",
+      "kind": "bark",
+      "sets": [
+        "bark_set"
+      ],
+      "source": "polyhaven"
+    },
+    {
+      "asset_id": "tree_bark_03",
+      "kind": "bark",
+      "sets": [
+        "bark_set"
+      ],
+      "source": "polyhaven"
+    },
+    {
+      "asset_id": "palm_tree_bark",
+      "kind": "bark",
+      "sets": [
+        "bark_set"
+      ],
+      "source": "polyhaven"
+    },
+    {
+      "asset_id": "sakura_bark",
+      "kind": "bark",
+      "sets": [
+        "bark_set"
+      ],
+      "source": "polyhaven"
+    },
+    {
+      "asset_id": "japanese_sycamore",
+      "kind": "bark",
+      "sets": [
+        "bark_set"
+      ],
+      "source": "polyhaven"
+    },
+    {
+      "asset_id": "japanese_hackberry_bark",
+      "kind": "bark",
+      "sets": [
+        "bark_set"
+      ],
+      "source": "polyhaven"
+    },
+    {
+      "asset_id": "chinese_cedar_bark",
+      "kind": "bark",
+      "sets": [
+        "bark_set"
+      ],
+      "source": "polyhaven"
+    },
+    {
+      "asset_id": "japanese_zelkova_bark",
+      "kind": "bark",
+      "sets": [
+        "bark_set"
+      ],
+      "source": "polyhaven"
+    },
+    {
+      "asset_id": "japanese_camphor_bark",
+      "kind": "bark",
+      "sets": [
+        "bark_set"
+      ],
+      "source": "polyhaven"
+    },
+    {
+      "asset_id": "jolcham_oak_bark_01",
+      "kind": "bark",
+      "sets": [
+        "bark_set"
+      ],
+      "source": "polyhaven"
+    }
+  ],
+  "format": 1,
+  "licenses": [
+    "CC0"
+  ],
+  "note": "Extra assets to mirror besides the pack manifests. The bark_set entries are the Poly Haven bark list (top 14 by downloads) frozen as explicit ids; refresh with --refresh-barks."
+}
