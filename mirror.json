@@ -1,5 +1,1294 @@
 {
+  "assets": {
+    "ambientcg/Bark005": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__Bark005__1k.zip",
+          "sha256": "5e90cda84ae4a2645192f4e7a609868c642bf24771dd1a02b0fd116d505ac9f8",
+          "size": 3355656,
+          "tag": "pack-mediterranean"
+        },
+        "2k": {
+          "name": "ambientcg__Bark005__2k.zip",
+          "sha256": "9ee7d68477e64b3e901244c5a44cade1f658e0cb186f7e1da6e5f5f8f87b9fab",
+          "size": 11361796,
+          "tag": "pack-mediterranean"
+        },
+        "4k": {
+          "name": "ambientcg__Bark005__4k.zip",
+          "sha256": "128026cd8efa75cea311e726afe426f7ac2a56deda735bea9bc896d0358bf2ee",
+          "size": 40423143,
+          "tag": "pack-mediterranean"
+        },
+        "8k": {
+          "name": "ambientcg__Bark005__8k.zip",
+          "sha256": "6cb9d9e40fef249ad373d5964869b00e37cebd819e2488c685a705600b5d8e4b",
+          "size": 174314587,
+          "tag": "pack-mediterranean"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/Bark005"
+    },
+    "ambientcg/Bark014": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__Bark014__1k.zip",
+          "sha256": "b45d220fd6a8a88a947096bfecdda0fbb7a8946e6923f0e43dc499b7028546f7",
+          "size": 7776470,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__Bark014__2k.zip",
+          "sha256": "29824423f417746dc8c044212a235b4bb8f62240f44c2fd52357f7cf1b33b701",
+          "size": 28835716,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__Bark014__4k.zip",
+          "sha256": "0f98fd4ec9a0f67e52ce06c13203cc149b0bf4ae42238200e94621d557959b4c",
+          "size": 109053196,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "ambientcg__Bark014__8k.zip",
+          "sha256": "43c82825a56cb2c1bb5dd0e6347ce535b5bcc6fd04fd57f8ef7b29ba94ffdde9",
+          "size": 439322762,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/Bark014"
+    },
+    "ambientcg/LeafSet019": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__LeafSet019__1k.zip",
+          "sha256": "0b9d347ce7317e5a3e24e6560a0a0c7966e5d6cf75e9a14025aeb25140480a43",
+          "size": 4544450,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__LeafSet019__2k.zip",
+          "sha256": "2c435cfdafb80bc53121e8092dcc03000e5f7e64c2697172f5c86e598d12e892",
+          "size": 15402445,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__LeafSet019__4k.zip",
+          "sha256": "81b66f656af0b2e8ec1cbb8bdfdaa8b1899800a36208ed21297f00306c7d6baf",
+          "size": 58800655,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "ambientcg__LeafSet019__8k.zip",
+          "sha256": "e502707babfc2e7c082fba7a4f274df9a14d1825bb7ce65f44520ddb7f2c7ef8",
+          "size": 284428965,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "atlas",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/LeafSet019"
+    },
+    "ambientcg/LeafSet027": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__LeafSet027__1k.zip",
+          "sha256": "8cb74404499034afe5dd42244da8814dc153c75ae09d1ba1949352511aae26a8",
+          "size": 3688691,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__LeafSet027__2k.zip",
+          "sha256": "c2e97023283f1a9981014c8e046ee6f28a3932b5a9caff4e3550684bdba1c9a2",
+          "size": 11090349,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__LeafSet027__4k.zip",
+          "sha256": "060dada3481ece05518595fc7b713313b8ba3d1e9519dda2f23cd495f5383462",
+          "size": 34941273,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "ambientcg__LeafSet027__8k.zip",
+          "sha256": "b51ad6295ffbd4176bbe896d9973da7ab2ad8a9227f2f4b9213e36a4f8f31ddd",
+          "size": 113550055,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "atlas",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/LeafSet027"
+    },
+    "polyhaven/bark_brown_01": {
+      "credits": "Rob Tuytel",
+      "files": {
+        "1k": {
+          "name": "polyhaven__bark_brown_01__1k.zip",
+          "sha256": "7b768daad7951324d650e374a11e115b9c570cb0529b39351b17f8a639dd88ea",
+          "size": 2884830,
+          "tag": "pack-extra"
+        },
+        "2k": {
+          "name": "polyhaven__bark_brown_01__2k.zip",
+          "sha256": "b636a6b09c8487659e8b5727f287ea2fff888118a0a744bcc4e543e2b48b4f6c",
+          "size": 10756474,
+          "tag": "pack-extra"
+        },
+        "4k": {
+          "name": "polyhaven__bark_brown_01__4k.zip",
+          "sha256": "e71c9281c7af618cad41f542267a95b5f305545e40a8f8312b8b876f1f457d8b",
+          "size": 39774464,
+          "tag": "pack-extra"
+        },
+        "8k": {
+          "name": "polyhaven__bark_brown_01__8k.zip",
+          "sha256": "c584058f856906c4fe8d8f6d3ca9c6917840435b1c6daee0295311f5aa3e0c70",
+          "size": 164782937,
+          "tag": "pack-extra"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "sets": [
+        "bark_set"
+      ],
+      "source_url": "https://polyhaven.com/a/bark_brown_01"
+    },
+    "polyhaven/bark_brown_02": {
+      "credits": "Rob Tuytel",
+      "files": {
+        "1k": {
+          "name": "polyhaven__bark_brown_02__1k.zip",
+          "sha256": "3103c7a26240f881fcf25405241b89fe1ef08badae83a9c2a022bfc40cc69242",
+          "size": 2706728,
+          "tag": "pack-extra"
+        },
+        "2k": {
+          "name": "polyhaven__bark_brown_02__2k.zip",
+          "sha256": "d6aa1094d8be1aeb3ac478aa0d5b90c6499bd4d76537b04914346224f28df85a",
+          "size": 9760823,
+          "tag": "pack-extra"
+        },
+        "4k": {
+          "name": "polyhaven__bark_brown_02__4k.zip",
+          "sha256": "5445345f0de22170a1fbce7faf602fd032d1e0af9054b19abaec2f58db23d44f",
+          "size": 33423324,
+          "tag": "pack-extra"
+        },
+        "8k": {
+          "name": "polyhaven__bark_brown_02__8k.zip",
+          "sha256": "36f7223ffac895ed8d841504926a11a56dc28e4e9036479572d21e8d6ea650df",
+          "size": 113450866,
+          "tag": "pack-extra"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "sets": [
+        "bark_set"
+      ],
+      "source_url": "https://polyhaven.com/a/bark_brown_02"
+    },
+    "polyhaven/bark_platanus": {
+      "credits": "Dimitrios Savva",
+      "files": {
+        "1k": {
+          "name": "polyhaven__bark_platanus__1k.zip",
+          "sha256": "255bff1d397a9270b3e2af77ce6ff27aa0235f6eb09c45659918a2fd8292a279",
+          "size": 3426232,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "polyhaven__bark_platanus__2k.zip",
+          "sha256": "9d636e5588a9ade824e5a4cc643e304a7a23bf600409d2c6d01a99ee418bdb71",
+          "size": 12791908,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "polyhaven__bark_platanus__4k.zip",
+          "sha256": "4617497c0c3b97e2d7aa33f668ed720aaf90d36f6e7102eac3009e32cd6b414d",
+          "size": 43857343,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "polyhaven__bark_platanus__8k.zip",
+          "sha256": "4f36ddbe5df112aa0d43d9bd35b9b4f88233907919a6990860c8de791a8e200b",
+          "size": 127770312,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/bark_platanus"
+    },
+    "polyhaven/bark_willow": {
+      "credits": "Dario Barresi, Dimitrios Savva",
+      "files": {
+        "1k": {
+          "name": "polyhaven__bark_willow__1k.zip",
+          "sha256": "bb48041c4633e62cc37fd93e10656c1e3ffef2871932592ebd8066cd30011db0",
+          "size": 3971287,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "polyhaven__bark_willow__2k.zip",
+          "sha256": "c44a2da50efdaf4fca5dbff58577be0482cfbfdaa0f24e6345285e1ba2eaca80",
+          "size": 15180522,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "polyhaven__bark_willow__4k.zip",
+          "sha256": "e95bbd677d4d4759afa33823c502b5e9b5b33d4d24f69be4a83506acf5a06894",
+          "size": 55540489,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "polyhaven__bark_willow__8k.zip",
+          "sha256": "097656d6cdc63a88f189acc8251a67fbe4ad90f9f45fd6fafb37fa0ac3c15fa7",
+          "size": 194069392,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "sets": [
+        "bark_set"
+      ],
+      "source_url": "https://polyhaven.com/a/bark_willow"
+    },
+    "polyhaven/bark_willow_02": {
+      "credits": "Charlotte Baglioni",
+      "files": {
+        "1k": {
+          "name": "polyhaven__bark_willow_02__1k.zip",
+          "sha256": "89a9af9e13085cba7ca823869029fc4b17008236eb13d568cc29e999cd7f5b94",
+          "size": 4367015,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "polyhaven__bark_willow_02__2k.zip",
+          "sha256": "2d1c3702ac25668adfbaeb862bec5745e0b98d1c30e06cbe93c63f192ff8b7b5",
+          "size": 16653043,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "polyhaven__bark_willow_02__4k.zip",
+          "sha256": "e156676103092c8638525b57cfe0a4e631b9a205719f4990a17a3f4ea9e7e2a3",
+          "size": 61048390,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "polyhaven__bark_willow_02__8k.zip",
+          "sha256": "409d56deba3386e3d80b0e56f61ad441f1fcaeff6d57a4962f4a17338be08be1",
+          "size": 202958153,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "sets": [
+        "bark_set"
+      ],
+      "source_url": "https://polyhaven.com/a/bark_willow_02"
+    },
+    "polyhaven/chinese_cedar_bark": {
+      "credits": "Charlotte Baglioni",
+      "files": {
+        "1k": {
+          "name": "polyhaven__chinese_cedar_bark__1k.zip",
+          "sha256": "5136994c56d9af38a0fc413bd9bd1c4adf543ae0008d803a82f5260c0b6c2781",
+          "size": 3035600,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "polyhaven__chinese_cedar_bark__2k.zip",
+          "sha256": "cf38b5e8d89fc40795bc024673b8f02551247d25c8dc72ef23c520928a228c74",
+          "size": 11638512,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "polyhaven__chinese_cedar_bark__4k.zip",
+          "sha256": "323b43196a2ba73cf44d6cf1f22a2c3a23fb55c5b74330e10c0325318c8a6955",
+          "size": 43829705,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "polyhaven__chinese_cedar_bark__8k.zip",
+          "sha256": "cf67e5b4df23c4d03bcff773c448dc537e5500f2e98c9e8ec90efa3976d27602",
+          "size": 155772563,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "sets": [
+        "bark_set"
+      ],
+      "source_url": "https://polyhaven.com/a/chinese_cedar_bark"
+    },
+    "polyhaven/fern_02": {
+      "credits": "Rob Tuytel, Rico Cilliers",
+      "files": {
+        "1k": {
+          "name": "polyhaven__fern_02__1k.zip",
+          "sha256": "9b860f38ccda5c74e50739fa11db8466e99eeed9d9af17e649e9f9d12eac74de",
+          "size": 1726137,
+          "tag": "pack-base"
+        },
+        "2k": {
+          "name": "polyhaven__fern_02__2k.zip",
+          "sha256": "2eb8fec6fee92398b42efcf8015317eaee7ff050891f96a8f5176417ddace9a4",
+          "size": 5186423,
+          "tag": "pack-base"
+        },
+        "4k": {
+          "name": "polyhaven__fern_02__4k.zip",
+          "sha256": "8ec5b699a779677bc21f07c3ec7f6082dab786568b7de4b50e927f46bb298e6c",
+          "size": 16679325,
+          "tag": "pack-base"
+        },
+        "8k": {
+          "name": "polyhaven__fern_02__8k.zip",
+          "sha256": "6bf0fb1e7f4f5b379dadd96832d2b3a9e9dde38c790e4f90c3c06490a4f7b521",
+          "size": 47379677,
+          "tag": "pack-base"
+        }
+      },
+      "kind": "plant",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/fern_02"
+    },
+    "polyhaven/fir_sapling": {
+      "credits": "Rob Tuytel, Rico Cilliers",
+      "files": {
+        "1k": {
+          "name": "polyhaven__fir_sapling__1k.zip",
+          "sha256": "d70d3bc80e6c4173e5e5a9949ccaf8363b8a704a02127bc5f3f6e80be0370f4a",
+          "size": 30408731,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "polyhaven__fir_sapling__2k.zip",
+          "sha256": "1a8dd9b9973f7ca37301a742ee3890b9945fa4833a6d3347ab7319ed755e099f",
+          "size": 79481788,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "polyhaven__fir_sapling__4k.zip",
+          "sha256": "fd095cd45a978c35226c87a20a7ca2d040b9559451c7eb64b86d20cd77a8dc2f",
+          "size": 251345605,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "polyhaven__fir_sapling__8k.zip",
+          "sha256": "3322f542049acbf1e48bb394fa959b6d4fd0c7c77e2567a8b3f0745089a4403e",
+          "size": 869824907,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "plant",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/fir_sapling"
+    },
+    "polyhaven/fir_tree_01": {
+      "credits": "Rob Tuytel, Rico Cilliers",
+      "files": {
+        "1k": {
+          "name": "polyhaven__fir_tree_01__1k.zip",
+          "sha256": "a01f2b80f07b217fa0dada8d46f8cf7770c3ccf7d5b7da823186c575d93b10ab",
+          "size": 270494648,
+          "tag": "pack-base"
+        },
+        "2k": {
+          "name": "polyhaven__fir_tree_01__2k.zip",
+          "sha256": "85c1ad38528a93f3c2e35991b126c127340ae7f4ea6381dc80a3809a7d418279",
+          "size": 421219287,
+          "tag": "pack-base"
+        },
+        "4k": {
+          "name": "polyhaven__fir_tree_01__4k.zip",
+          "sha256": "81b5de4a0dba97e975845defba5fae1fac8c83ea59c075e9f1c74f5f623bd294",
+          "size": 951658269,
+          "tag": "pack-base"
+        }
+      },
+      "kind": "plant",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/fir_tree_01"
+    },
+    "polyhaven/island_tree_01": {
+      "credits": "Rob Tuytel, Rico Cilliers",
+      "files": {
+        "1k": {
+          "name": "polyhaven__island_tree_01__1k.zip",
+          "sha256": "fe9bc1ff94d892b4964e7487dce2bd62d6ce59f85c011c50e72ab18df5aa7117",
+          "size": 78610692,
+          "tag": "pack-base"
+        },
+        "2k": {
+          "name": "polyhaven__island_tree_01__2k.zip",
+          "sha256": "93244a738b8f6aa214243342a8ead3665903303930527bc0aac0e15fbedd291f",
+          "size": 136520744,
+          "tag": "pack-base"
+        },
+        "4k": {
+          "name": "polyhaven__island_tree_01__4k.zip",
+          "sha256": "b78a7ee40473d87e1d0f2d77dc907ccc8b9c29cda3d23d4f3820642081617437",
+          "size": 336527176,
+          "tag": "pack-base"
+        },
+        "8k": {
+          "name": "polyhaven__island_tree_01__8k.zip",
+          "sha256": "3fda1904ba0eace9e9540b3b446bbbe208bd6a1b200fc7cb7a9eb48406a8f77c",
+          "size": 934953120,
+          "tag": "pack-base"
+        }
+      },
+      "kind": "plant",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/island_tree_01"
+    },
+    "polyhaven/jacaranda_tree": {
+      "credits": "Rob Tuytel, Rico Cilliers",
+      "files": {
+        "1k": {
+          "name": "polyhaven__jacaranda_tree__1k.zip",
+          "sha256": "9e8d77bdc40178153e382487eb7ccca5542d1b31bbd52a4e194c573fd5e63806",
+          "size": 210361683,
+          "tag": "pack-base"
+        },
+        "2k": {
+          "name": "polyhaven__jacaranda_tree__2k.zip",
+          "sha256": "bdb6f74438ef57e15449a22c25fbb62b30f4d45234d081997d64424e4dd13c73",
+          "size": 297176018,
+          "tag": "pack-base"
+        },
+        "4k": {
+          "name": "polyhaven__jacaranda_tree__4k.zip",
+          "sha256": "9163c0ff9c3ca0bd72d7e146baa439cff7042dcc16e064c518e25d4b793610cb",
+          "size": 581388879,
+          "tag": "pack-base"
+        },
+        "8k": {
+          "name": "polyhaven__jacaranda_tree__8k.zip",
+          "sha256": "7db882754b6217291f0240fb791f38327000906df8afb1e25f149baa10065eae",
+          "size": 1345893746,
+          "tag": "pack-base"
+        }
+      },
+      "kind": "plant",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/jacaranda_tree"
+    },
+    "polyhaven/japanese_camphor_bark": {
+      "credits": "Charlotte Baglioni",
+      "files": {
+        "1k": {
+          "name": "polyhaven__japanese_camphor_bark__1k.zip",
+          "sha256": "c5a748363b9fc292014aa51c9d5c3baf5ac877f3e858094facddc3993360f624",
+          "size": 4461445,
+          "tag": "pack-extra"
+        },
+        "2k": {
+          "name": "polyhaven__japanese_camphor_bark__2k.zip",
+          "sha256": "5523d75c78fb60d9cc9d488f1746ee6e36820a569e1953f108e205feafd2cdaa",
+          "size": 17006543,
+          "tag": "pack-extra"
+        },
+        "4k": {
+          "name": "polyhaven__japanese_camphor_bark__4k.zip",
+          "sha256": "af1311ca05c0c35121f336c29566934d3ae1bd9b849360d02dc02af9569f6135",
+          "size": 61236677,
+          "tag": "pack-extra"
+        },
+        "8k": {
+          "name": "polyhaven__japanese_camphor_bark__8k.zip",
+          "sha256": "15e72f2a264ab43614beea9ba51311a1eea011161fe1f2f295ccb2e61a9165ea",
+          "size": 200652210,
+          "tag": "pack-extra"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "sets": [
+        "bark_set"
+      ],
+      "source_url": "https://polyhaven.com/a/japanese_camphor_bark"
+    },
+    "polyhaven/japanese_cedar_bark": {
+      "credits": "Charlotte Baglioni",
+      "files": {
+        "1k": {
+          "name": "polyhaven__japanese_cedar_bark__1k.zip",
+          "sha256": "42ed136d27c71bc6a15d5237dd7ca6e596b95e85963050b6fb68a94b9d6b0527",
+          "size": 6017142,
+          "tag": "pack-mediterranean"
+        },
+        "2k": {
+          "name": "polyhaven__japanese_cedar_bark__2k.zip",
+          "sha256": "be47654d3ac1e064a6058e27eeb37727487af809da701fb18772a983fe866116",
+          "size": 21931801,
+          "tag": "pack-mediterranean"
+        },
+        "4k": {
+          "name": "polyhaven__japanese_cedar_bark__4k.zip",
+          "sha256": "1201399802fb1f012f749394424c40d1be6cc23a49b616e092ca7a7c1ef881ad",
+          "size": 80413289,
+          "tag": "pack-mediterranean"
+        },
+        "8k": {
+          "name": "polyhaven__japanese_cedar_bark__8k.zip",
+          "sha256": "b059d168a14c8f3ae56ccb29be5ccfd92db6c767b0ee2204dfb97e09ab910411",
+          "size": 280019672,
+          "tag": "pack-mediterranean"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/japanese_cedar_bark"
+    },
+    "polyhaven/japanese_hackberry_bark": {
+      "credits": "Charlotte Baglioni",
+      "files": {
+        "1k": {
+          "name": "polyhaven__japanese_hackberry_bark__1k.zip",
+          "sha256": "1bdec58ff7da234227017b8da78283bd5155d27cab81b1486631b61281bcb48c",
+          "size": 3854737,
+          "tag": "pack-extra"
+        },
+        "2k": {
+          "name": "polyhaven__japanese_hackberry_bark__2k.zip",
+          "sha256": "e51823aa7f6f77b6b150bb855b41aa9bfc49d33ff45e6f80644d306f0961db00",
+          "size": 15619615,
+          "tag": "pack-extra"
+        },
+        "4k": {
+          "name": "polyhaven__japanese_hackberry_bark__4k.zip",
+          "sha256": "0a226ec0da345d0ac610144d31e39ebfdedd1bdbda8f5fc720de0947f4b01e33",
+          "size": 58628729,
+          "tag": "pack-extra"
+        },
+        "8k": {
+          "name": "polyhaven__japanese_hackberry_bark__8k.zip",
+          "sha256": "76e09dbd7e2e8768015082be892d3ccb68af2ddfdc43b3d8d38029deae368bb8",
+          "size": 196530342,
+          "tag": "pack-extra"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "sets": [
+        "bark_set"
+      ],
+      "source_url": "https://polyhaven.com/a/japanese_hackberry_bark"
+    },
+    "polyhaven/japanese_sycamore": {
+      "credits": "Charlotte Baglioni",
+      "files": {
+        "1k": {
+          "name": "polyhaven__japanese_sycamore__1k.zip",
+          "sha256": "d15071ecfcd492c179bbbe17c19217cf42654d8a76e0d80e6cfc6878f1d458d3",
+          "size": 5132386,
+          "tag": "pack-extra"
+        },
+        "2k": {
+          "name": "polyhaven__japanese_sycamore__2k.zip",
+          "sha256": "f56b6bdd5e0da4dadaa162b5a7c67aa6ca7d603a3be182662a20963a129b9769",
+          "size": 20381814,
+          "tag": "pack-extra"
+        },
+        "4k": {
+          "name": "polyhaven__japanese_sycamore__4k.zip",
+          "sha256": "8951f5a58dd39c2d936ed62e25ba8bc5834763474a3218af019e28113eb65341",
+          "size": 80875823,
+          "tag": "pack-extra"
+        },
+        "8k": {
+          "name": "polyhaven__japanese_sycamore__8k.zip",
+          "sha256": "d259eef236f85fbb7cb7ef0afd8a90b7acbdb79efbcb1dbf3d23247404d5aeac",
+          "size": 280022334,
+          "tag": "pack-extra"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "sets": [
+        "bark_set"
+      ],
+      "source_url": "https://polyhaven.com/a/japanese_sycamore"
+    },
+    "polyhaven/japanese_zelkova_bark": {
+      "credits": "Charlotte Baglioni",
+      "files": {
+        "1k": {
+          "name": "polyhaven__japanese_zelkova_bark__1k.zip",
+          "sha256": "86848a150c22b8103b9c505f3b08493140d54606040f099b220d4c34b4ec764b",
+          "size": 3679356,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "polyhaven__japanese_zelkova_bark__2k.zip",
+          "sha256": "b35bab43d580a70068b73d90682f34d8070d6971e162cf6d4df1bd169bbe28e0",
+          "size": 14808154,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "polyhaven__japanese_zelkova_bark__4k.zip",
+          "sha256": "f45bd0d25adb2ff0a8c1157e27e7141c9e2c77b56c38e7d1d6465bb28fdb61e3",
+          "size": 55700183,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "polyhaven__japanese_zelkova_bark__8k.zip",
+          "sha256": "98b0541682cc02b3cce854856c66a45cd02a853bf568d2af244d0267707d66c5",
+          "size": 186136522,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "sets": [
+        "bark_set"
+      ],
+      "source_url": "https://polyhaven.com/a/japanese_zelkova_bark"
+    },
+    "polyhaven/jolcham_oak_bark_01": {
+      "credits": "Charlotte Baglioni",
+      "files": {
+        "1k": {
+          "name": "polyhaven__jolcham_oak_bark_01__1k.zip",
+          "sha256": "d6c273200fd72ef8af69b2b60943c8d6b0025c411061e6122e440ee4a81913b0",
+          "size": 8174822,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "polyhaven__jolcham_oak_bark_01__2k.zip",
+          "sha256": "458acc5b34a1219092d1a8023cd5a5a002b3661e89d25dc2c641cca4c5b5a5a2",
+          "size": 30509283,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "polyhaven__jolcham_oak_bark_01__4k.zip",
+          "sha256": "973d5f26c0a2e427a2e0829bd9fc7eb0f9687c06ab387fb9ab14dc1986728667",
+          "size": 108316787,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "polyhaven__jolcham_oak_bark_01__8k.zip",
+          "sha256": "6cc9039e8f39849b33a8ff8995973ac47f0fb004d6a53357b422fe59ffe57f59",
+          "size": 361181519,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "sets": [
+        "bark_set"
+      ],
+      "source_url": "https://polyhaven.com/a/jolcham_oak_bark_01"
+    },
+    "polyhaven/knotted_pine_bark": {
+      "credits": "Dimitrios Savva",
+      "files": {
+        "1k": {
+          "name": "polyhaven__knotted_pine_bark__1k.zip",
+          "sha256": "cfc8a430cf80f30b96eb83f0441fd1a2850b613d3e9c5aabf8a296983fd891c0",
+          "size": 3955728,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "polyhaven__knotted_pine_bark__2k.zip",
+          "sha256": "333f565295ff8ae02a0e5a00738eb3dbe05ed7a69987b42295f009366b2b307e",
+          "size": 15152171,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "polyhaven__knotted_pine_bark__4k.zip",
+          "sha256": "9e8cc5d8cf18761f472bb88957b54d2ee3ba0eddd59e8ca7e90b95dd4eb517b8",
+          "size": 54811263,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "polyhaven__knotted_pine_bark__8k.zip",
+          "sha256": "937f01959a76e04d7931a57e1d8af35a8dd32be2919b5924925647625707d50b",
+          "size": 181776227,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/knotted_pine_bark"
+    },
+    "polyhaven/metasequoia_bark": {
+      "credits": "Charlotte Baglioni",
+      "files": {
+        "1k": {
+          "name": "polyhaven__metasequoia_bark__1k.zip",
+          "sha256": "e474ce3f37c610eca0e1e405fda7a1a2506c9421a0ce32b91620efc6c2bfc0fe",
+          "size": 3314895,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "polyhaven__metasequoia_bark__2k.zip",
+          "sha256": "27b6a888cad9c6a041171a89b2383c175273d14c38159dc6b7d4dd47d1da7db6",
+          "size": 12603794,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "polyhaven__metasequoia_bark__4k.zip",
+          "sha256": "d9f4dead56003d54d92d00b181471124870e35ce2c6fab52017e3e4d8584b210",
+          "size": 46584632,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "polyhaven__metasequoia_bark__8k.zip",
+          "sha256": "77810f6b74954714264b6f04af50643c36d61d75041189f4ef6e96c92d5efb48",
+          "size": 169092383,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/metasequoia_bark"
+    },
+    "polyhaven/oak_veneer_02": {
+      "credits": "Jenelle van Heerden",
+      "files": {
+        "1k": {
+          "name": "polyhaven__oak_veneer_02__1k.zip",
+          "sha256": "2d333b16269a822fdb23e85dc9e5eb5bd6cd9c25c8df3488a01a3d9da7f4f5d3",
+          "size": 2296583,
+          "tag": "pack-extra"
+        },
+        "2k": {
+          "name": "polyhaven__oak_veneer_02__2k.zip",
+          "sha256": "393023863188dbd987d69e99382fe3065af5aae2078ff75d14d8f3cdd771113b",
+          "size": 9826833,
+          "tag": "pack-extra"
+        },
+        "4k": {
+          "name": "polyhaven__oak_veneer_02__4k.zip",
+          "sha256": "23e7d2db94c2874886e82cd258909644c0ae719de9b996ce0a8b867885c7d480",
+          "size": 38100415,
+          "tag": "pack-extra"
+        },
+        "8k": {
+          "name": "polyhaven__oak_veneer_02__8k.zip",
+          "sha256": "e3f3fa8c3f8a1c61140ce659c6d3602acef2c22cbc41d3554b5f7ffed0697560",
+          "size": 118470133,
+          "tag": "pack-extra"
+        }
+      },
+      "kind": "wood",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/oak_veneer_02"
+    },
+    "polyhaven/pachira_aquatica_01": {
+      "credits": "Rob Tuytel, Rico Cilliers",
+      "files": {
+        "1k": {
+          "name": "polyhaven__pachira_aquatica_01__1k.zip",
+          "sha256": "c09c51b388d5405b2d0f569a70159005acb9e8a79cb76f790a132654eaf53d4c",
+          "size": 17218881,
+          "tag": "pack-base"
+        },
+        "2k": {
+          "name": "polyhaven__pachira_aquatica_01__2k.zip",
+          "sha256": "9649fbb84bcf2ec776238ac82ecc82f7592476662ac43ae519c64717dff8b261",
+          "size": 51265533,
+          "tag": "pack-base"
+        },
+        "4k": {
+          "name": "polyhaven__pachira_aquatica_01__4k.zip",
+          "sha256": "8a1be2cd7da1404d02197ad27701e4a1da8c89c8477ca12d6749f6f9b6db0105",
+          "size": 155405597,
+          "tag": "pack-base"
+        },
+        "8k": {
+          "name": "polyhaven__pachira_aquatica_01__8k.zip",
+          "sha256": "5a69a55b4e0bfef1e3c094c68ca3cf494f83f70331ff1081099ed8cc89904aae",
+          "size": 414815622,
+          "tag": "pack-base"
+        }
+      },
+      "kind": "plant",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/pachira_aquatica_01"
+    },
+    "polyhaven/palm_tree_bark": {
+      "credits": "Dimitrios Savva, Rico Cilliers",
+      "files": {
+        "1k": {
+          "name": "polyhaven__palm_tree_bark__1k.zip",
+          "sha256": "4a7d054bd23cc33f4ae1b7cd0f5286ae95de77fb945e2826b8900cfc2ddb440d",
+          "size": 6766954,
+          "tag": "pack-extra"
+        },
+        "2k": {
+          "name": "polyhaven__palm_tree_bark__2k.zip",
+          "sha256": "94485cc4fcd8f6ae09697041e7626a6153dbd4c1a481db848734a2f2e0bca32d",
+          "size": 27283679,
+          "tag": "pack-extra"
+        },
+        "4k": {
+          "name": "polyhaven__palm_tree_bark__4k.zip",
+          "sha256": "1a829fb133f9484ac8c234fa1bd79e9c7d7c571dbf9fc7573b1b899c3ac85d7b",
+          "size": 101794072,
+          "tag": "pack-extra"
+        },
+        "8k": {
+          "name": "polyhaven__palm_tree_bark__8k.zip",
+          "sha256": "967f11f57f1f4b545babf2589c134a7f053d249ed9e7ffb55fa4366dd1f7b218",
+          "size": 324251217,
+          "tag": "pack-extra"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "sets": [
+        "bark_set"
+      ],
+      "source_url": "https://polyhaven.com/a/palm_tree_bark"
+    },
+    "polyhaven/pine_bark": {
+      "credits": "Dimitrios Savva",
+      "files": {
+        "1k": {
+          "name": "polyhaven__pine_bark__1k.zip",
+          "sha256": "d6dbd86bb3ad956ab4bdfd08fb80161721a196fc2e83b7bc2e10d9ccd2c71129",
+          "size": 3727763,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "polyhaven__pine_bark__2k.zip",
+          "sha256": "e5a40112d22f9d32f9a9585a899fa9d42ce567031faa70576b21f9bf669229bc",
+          "size": 14019932,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "polyhaven__pine_bark__4k.zip",
+          "sha256": "c0d3b912258b1922f972369290b5f99e3533af489ff2a5f2d6b16d8729665712",
+          "size": 52700858,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "polyhaven__pine_bark__8k.zip",
+          "sha256": "d84d092fe917b1e6165ea59857d8550f1b8de81cf25b058599547d2fe5e3b228",
+          "size": 187245748,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "sets": [
+        "bark_set"
+      ],
+      "source_url": "https://polyhaven.com/a/pine_bark"
+    },
+    "polyhaven/pine_sapling_medium": {
+      "credits": "Rob Tuytel, Rico Cilliers",
+      "files": {
+        "1k": {
+          "name": "polyhaven__pine_sapling_medium__1k.zip",
+          "sha256": "f79ea63fbd3b6812816e1286e1a8067327033e0719d70dfb23f6c0dbcd702a37",
+          "size": 220423576,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "polyhaven__pine_sapling_medium__2k.zip",
+          "sha256": "d821586d8622f3d4d6729684d700f5e8fe1d28571b6cafd8b59275deb9197198",
+          "size": 281426020,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "polyhaven__pine_sapling_medium__4k.zip",
+          "sha256": "ffd43f3385fc94a1015f4b2ba8baeaaf7a4947b6c429a111fa1bea5eaac8ac29",
+          "size": 499458929,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "polyhaven__pine_sapling_medium__8k.zip",
+          "sha256": "dd3da4d6dd8755e10cbe49859495893f3bf166518a47df7508adda277a2f5e5e",
+          "size": 1310834082,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "plant",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/pine_sapling_medium"
+    },
+    "polyhaven/pine_sapling_small": {
+      "credits": "Rob Tuytel, Rico Cilliers",
+      "files": {
+        "1k": {
+          "name": "polyhaven__pine_sapling_small__1k.zip",
+          "sha256": "3e7a9daac09a83f628e77b45383f01317a8ce63f079b5821fcc9358cd1df238d",
+          "size": 33266191,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "polyhaven__pine_sapling_small__2k.zip",
+          "sha256": "b3c501bcc4b8ccf8ead87d8a46c81c1fd89e4ad81bd95cad671a82e762f1f335",
+          "size": 89749726,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "polyhaven__pine_sapling_small__4k.zip",
+          "sha256": "6509e5e00ef2c793d38051e9313b176b6f35c09090ded496e55a1969e9b3f47f",
+          "size": 289427728,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "polyhaven__pine_sapling_small__8k.zip",
+          "sha256": "d3bc16ed4bb463bb1cb55ad9ed3180bb5782945486fac732d8df062859dec7ab",
+          "size": 1016516170,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "plant",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/pine_sapling_small"
+    },
+    "polyhaven/pine_tree_01": {
+      "credits": "Rob Tuytel, Rico Cilliers",
+      "files": {
+        "1k": {
+          "name": "polyhaven__pine_tree_01__1k.zip",
+          "sha256": "62fa26bed70a5e53d2d26c124041c36adc2bbede0846bc3574be723b3cb9e8df",
+          "size": 617263155,
+          "tag": "pack-base"
+        },
+        "2k": {
+          "name": "polyhaven__pine_tree_01__2k.zip",
+          "sha256": "283c46fc8daf475a137bc9a4bb0a5dd288865c2383aa524cedb638d2db7f6018",
+          "size": 767492910,
+          "tag": "pack-base"
+        },
+        "4k": {
+          "name": "polyhaven__pine_tree_01__4k.zip",
+          "sha256": "7bf2f28c9d28dead2b86a94e9e9399366f8a35bf5da1ec8f57580d7d4decc2e4",
+          "size": 1298883071,
+          "tag": "pack-base"
+        }
+      },
+      "kind": "plant",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/pine_tree_01"
+    },
+    "polyhaven/rough_wood": {
+      "credits": "Rob Tuytel",
+      "files": {
+        "1k": {
+          "name": "polyhaven__rough_wood__1k.zip",
+          "sha256": "da21267ffa35b47f3d929df15d0bdeaa6bfd4d865ede518b3c4c0dedc4e4a7ab",
+          "size": 2081621,
+          "tag": "pack-extra"
+        },
+        "2k": {
+          "name": "polyhaven__rough_wood__2k.zip",
+          "sha256": "c924f97e7d44d562b5206055bfa769d4e25c9c1ce4d364c1d91dcf83d689de37",
+          "size": 7518220,
+          "tag": "pack-extra"
+        },
+        "4k": {
+          "name": "polyhaven__rough_wood__4k.zip",
+          "sha256": "7cae11cfb28da0e5a3127250aa1bb5c550733949fe3e0b3639e58417e0075d61",
+          "size": 27284620,
+          "tag": "pack-extra"
+        },
+        "8k": {
+          "name": "polyhaven__rough_wood__8k.zip",
+          "sha256": "5cc1cc58b1c70e7b15f490452b1784c3ebc4a3e31302432cbc61b6edab78c995",
+          "size": 107003235,
+          "tag": "pack-extra"
+        }
+      },
+      "kind": "wood",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/rough_wood"
+    },
+    "polyhaven/sakura_bark": {
+      "credits": "Charlotte Baglioni",
+      "files": {
+        "1k": {
+          "name": "polyhaven__sakura_bark__1k.zip",
+          "sha256": "1e02194b29a3af9e3d19cdc0f767df3a5608eb8dc4339305525b3187bf95f9d3",
+          "size": 4075549,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "polyhaven__sakura_bark__2k.zip",
+          "sha256": "2e90f529155425e9311933905dfc7efe028188f898712eaf14ce96681e76d96c",
+          "size": 15880421,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "polyhaven__sakura_bark__4k.zip",
+          "sha256": "51a1c916760449ce0f385d3df1fe2e5bc3a5602a21c17f0f816336f706183c59",
+          "size": 58293018,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "polyhaven__sakura_bark__8k.zip",
+          "sha256": "b01a31aaff9032480a5461b60184f690d1484859fd7962dc7ea481147119581a",
+          "size": 193636029,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "sets": [
+        "bark_set"
+      ],
+      "source_url": "https://polyhaven.com/a/sakura_bark"
+    },
+    "polyhaven/shrub_01": {
+      "credits": "Rico Cilliers",
+      "files": {
+        "1k": {
+          "name": "polyhaven__shrub_01__1k.zip",
+          "sha256": "3f30f18bba7f9ca9c35dfbdf3423c6dcbc2ae4fb1906b6961567465c6ccc3cbb",
+          "size": 10006558,
+          "tag": "pack-base"
+        },
+        "2k": {
+          "name": "polyhaven__shrub_01__2k.zip",
+          "sha256": "783c5ffb14e5d9cd26c17936cb8341cef1590e04610bec39a0001480877ac8c4",
+          "size": 17924531,
+          "tag": "pack-base"
+        },
+        "4k": {
+          "name": "polyhaven__shrub_01__4k.zip",
+          "sha256": "b484f39e05a0cb70e82d1b5935f0979a434e0332ae775ddc206ddc742ad03be4",
+          "size": 42771859,
+          "tag": "pack-base"
+        }
+      },
+      "kind": "plant",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/shrub_01"
+    },
+    "polyhaven/shrub_02": {
+      "credits": "Rico Cilliers",
+      "files": {
+        "1k": {
+          "name": "polyhaven__shrub_02__1k.zip",
+          "sha256": "fc2ec52d5193e77063f66134a99214a7770c1e6682859755a317180cd6c997a3",
+          "size": 2878842,
+          "tag": "pack-base"
+        },
+        "2k": {
+          "name": "polyhaven__shrub_02__2k.zip",
+          "sha256": "3e29008cbcf80d57ca7338dfe518f25921cac36b34f7b1387e9b502ea6eeb715",
+          "size": 6946286,
+          "tag": "pack-base"
+        },
+        "4k": {
+          "name": "polyhaven__shrub_02__4k.zip",
+          "sha256": "8be8944251873ae235cbd61890265d2ff8bd010a0caa59a0f76db1450192d25b",
+          "size": 19170909,
+          "tag": "pack-base"
+        }
+      },
+      "kind": "plant",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/shrub_02"
+    },
+    "polyhaven/shrub_04": {
+      "credits": "Rico Cilliers",
+      "files": {
+        "1k": {
+          "name": "polyhaven__shrub_04__1k.zip",
+          "sha256": "057f43ef5dad330c69c260c8d7f9baf6572cf4a3e300585c3115cd1f9d64b536",
+          "size": 3145361,
+          "tag": "pack-base"
+        },
+        "2k": {
+          "name": "polyhaven__shrub_04__2k.zip",
+          "sha256": "ee1bd94c3773e0bc5c208e2d711d8b2674aa9c7e1e354b9ef0e433a3db9a9934",
+          "size": 6476360,
+          "tag": "pack-base"
+        },
+        "4k": {
+          "name": "polyhaven__shrub_04__4k.zip",
+          "sha256": "53e6a5984aa57176a29efe801dd656b3eb575372fd263a73bfa4a1adcfcc323a",
+          "size": 16344551,
+          "tag": "pack-base"
+        }
+      },
+      "kind": "plant",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/shrub_04"
+    },
+    "polyhaven/snow_02": {
+      "credits": "Rob Tuytel",
+      "files": {
+        "1k": {
+          "name": "polyhaven__snow_02__1k.zip",
+          "sha256": "1ef5c310ceec31c22bddde32004ffce147e16050db327cab167c23e5c356fb41",
+          "size": 2194094,
+          "tag": "pack-extra"
+        },
+        "2k": {
+          "name": "polyhaven__snow_02__2k.zip",
+          "sha256": "db29ac3826e74d5705546ff052f734aea15b5a1be46ea5af1112f88aab95dfe2",
+          "size": 9348334,
+          "tag": "pack-extra"
+        },
+        "4k": {
+          "name": "polyhaven__snow_02__4k.zip",
+          "sha256": "4b8f037fcdd707ea6e69d3a0faae305aed4925c67e1bcc85eac754c847512ccf",
+          "size": 35713454,
+          "tag": "pack-extra"
+        },
+        "8k": {
+          "name": "polyhaven__snow_02__8k.zip",
+          "sha256": "010de7d4e96e7a7bf48a49eb57cc05837f268dd349e04a26d762f8150743b384",
+          "size": 119864601,
+          "tag": "pack-extra"
+        }
+      },
+      "kind": "snow",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/snow_02"
+    },
+    "polyhaven/tree_bark_03": {
+      "credits": "Rob Tuytel",
+      "files": {
+        "1k": {
+          "name": "polyhaven__tree_bark_03__1k.zip",
+          "sha256": "9506ad3cb85f6748188f8304d0e5dd8d018751137bef79197f54b25c5488da41",
+          "size": 3113918,
+          "tag": "pack-extra"
+        },
+        "2k": {
+          "name": "polyhaven__tree_bark_03__2k.zip",
+          "sha256": "a52892448fb974bd730f0ba28c4cb0b76026cd424e2895f26146cde9a4d057d9",
+          "size": 11323740,
+          "tag": "pack-extra"
+        },
+        "4k": {
+          "name": "polyhaven__tree_bark_03__4k.zip",
+          "sha256": "c30efde30c499d7309b6e9bcc9b171d7323cd9d615199120ae1c52191b505bb5",
+          "size": 39884299,
+          "tag": "pack-extra"
+        },
+        "8k": {
+          "name": "polyhaven__tree_bark_03__8k.zip",
+          "sha256": "5580c39a55664b52249adce7edb7ebcb17007d353fec0da264a6bcfd3f066ac9",
+          "size": 144486479,
+          "tag": "pack-extra"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "sets": [
+        "bark_set"
+      ],
+      "source_url": "https://polyhaven.com/a/tree_bark_03"
+    },
+    "polyhaven/tree_small_02": {
+      "credits": "Rico Cilliers",
+      "files": {
+        "1k": {
+          "name": "polyhaven__tree_small_02__1k.zip",
+          "sha256": "e70d1bbe9d23de5b5a2667b0c93f2f57b0ee7c6252c485328a5ff945b30f612f",
+          "size": 82930939,
+          "tag": "pack-base"
+        },
+        "2k": {
+          "name": "polyhaven__tree_small_02__2k.zip",
+          "sha256": "40d62c33fd30773a971d52fa23bc58913f4072f26f34246decbdec0fe91925ac",
+          "size": 127768150,
+          "tag": "pack-base"
+        },
+        "4k": {
+          "name": "polyhaven__tree_small_02__4k.zip",
+          "sha256": "12da820ec684f97dd8121e74213b0979c6b7564dfb6605bac97c9d049956d439",
+          "size": 261120342,
+          "tag": "pack-base"
+        },
+        "8k": {
+          "name": "polyhaven__tree_small_02__8k.zip",
+          "sha256": "1ce1a1102ed67144d960d1abed45453048c751bfe2f439d745fb212e6ce169aa",
+          "size": 638127255,
+          "tag": "pack-base"
+        }
+      },
+      "kind": "plant",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/tree_small_02"
+    },
+    "polyhaven/trident_maple_bark": {
+      "credits": "Charlotte Baglioni",
+      "files": {
+        "1k": {
+          "name": "polyhaven__trident_maple_bark__1k.zip",
+          "sha256": "4697de4fa2800e7d8303d96f390ce286eeb6c05e362e224de72df418bbc2e3c8",
+          "size": 3349371,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "polyhaven__trident_maple_bark__2k.zip",
+          "sha256": "0514ee6f8221e924f45b6c62907cb20cb66ad82bb0b423cfe13207bf922640ab",
+          "size": 12469623,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "polyhaven__trident_maple_bark__4k.zip",
+          "sha256": "eed6acabbe3b75a77cc0b50b90b28059e2223ba775dae25bd4eb20821d88a992",
+          "size": 45096599,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "polyhaven__trident_maple_bark__8k.zip",
+          "sha256": "657acd93dd2a334e52f09a69e13135e4eedf00b1081a2b2c8f20fdec10952736",
+          "size": 157892332,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/trident_maple_bark"
+    },
+    "texturecan/wood_0027": {
+      "credits": "TextureCan",
+      "files": {
+        "1k": {
+          "name": "texturecan__wood_0027__1k.zip",
+          "sha256": "ef82e0b880c22d8dc837d4e873bd437152520da465ad2c373086eae178df3ccc",
+          "size": 11342992,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "texturecan__wood_0027__2k.zip",
+          "sha256": "836831495c3a41171ac41c1ddc48313975ec84a3138cb4ec49da459fa67e4f50",
+          "size": 39013553,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "texturecan__wood_0027__4k.zip",
+          "sha256": "280c29c7d073365d47e5a583f8cb8211b789cebc3e98ae002a5b38e0283d9195",
+          "size": 139749409,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://www.texturecan.com/details/221/"
+    }
+  },
+  "base_url": "https://github.com/LudiCrowsTech/LCT_Demeter_TreeLibrary_Assets/releases/download/assets-v1/",
   "format": 1,
-  "repo": "LudiCrowsTech/LCT_Demeter_TreeLibrary_Assets",
-  "assets": {}
+  "release_tag": "assets-v1",
+  "repo": "LudiCrowsTech/LCT_Demeter_TreeLibrary_Assets"
 }
