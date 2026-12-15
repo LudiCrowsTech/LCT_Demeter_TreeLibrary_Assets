@@ -1,5 +1,89 @@
 {
   "assets": {
+    "ambientcg/Bark001": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__Bark001__1k.zip",
+          "sha256": "641e3a979be89ceb7c57a5220efa32c35ac03459c4909983921e7cf65680fc76",
+          "size": 4815531,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__Bark001__2k.zip",
+          "sha256": "319d05c38baad7d6f3122dc3e15547069b6996c7cf5d3bac20bf161a629c7e32",
+          "size": 17213621,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__Bark001__4k.zip",
+          "sha256": "f7c4537a51941ed141553d31ecb94252181dfd0bf5c98d0318d3a5c01a0a1ab5",
+          "size": 58805491,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/Bark001"
+    },
+    "ambientcg/Bark002": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__Bark002__1k.zip",
+          "sha256": "94744e492dd3229348ad957f8833d0a7ce549b4b477b152848f85fe1dde692e5",
+          "size": 8618717,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__Bark002__2k.zip",
+          "sha256": "dcb5d5fb3205b1f492444b9c5d75f15b713296576e68b04cc3e43587bb08034b",
+          "size": 28094093,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__Bark002__4k.zip",
+          "sha256": "a4f6994e43d9c8c53c687fc5c16802b077b105fb12657c3990384fcd289921d3",
+          "size": 90297383,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/Bark002"
+    },
+    "ambientcg/Bark004": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__Bark004__1k.zip",
+          "sha256": "f76d200ebe396a2b7cfe664c7a2ac3381de0437d0328903b951b56232fbed29c",
+          "size": 7970380,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__Bark004__2k.zip",
+          "sha256": "476e8616bd58b80fbec3c8883c2a6c172cb0a383e643d18e30c8cc6df3c1f4a5",
+          "size": 25992524,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__Bark004__4k.zip",
+          "sha256": "97df1f693f902552a0cd867bde469f13ac2af66badf3731bedbb94b7c5df20f3",
+          "size": 82880394,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "ambientcg__Bark004__8k.zip",
+          "sha256": "2293998d82c3d2fdb4f47827aa748804bb451ff7034f09a9b19ba0ef65431bcd",
+          "size": 339043668,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/Bark004"
+    },
     "ambientcg/Bark005": {
       "credits": "ambientCG",
       "files": {
@@ -31,6 +115,102 @@
       "kind": "bark",
       "license": "CC0 1.0",
       "source_url": "https://ambientcg.com/a/Bark005"
+    },
+    "ambientcg/Bark006": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__Bark006__1k.zip",
+          "sha256": "d3adfba75d94cc7dfb4e38422a415ab89aae3bb3797184f037e0643c2a4cd436",
+          "size": 8615426,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__Bark006__2k.zip",
+          "sha256": "66961edfa0d76d434dcd3c134d774b34bf69fb171391454e37c97a810e18e661",
+          "size": 28257020,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__Bark006__4k.zip",
+          "sha256": "982506a0d9b68b4991d2c73b6d5741f4f50cee98475372613172446b0d5d5b79",
+          "size": 88365350,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "ambientcg__Bark006__8k.zip",
+          "sha256": "3f16af28183f69061d291a67d75aa6687b62535da9bb72c81a4b21ce33130042",
+          "size": 322457041,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/Bark006"
+    },
+    "ambientcg/Bark009": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__Bark009__1k.zip",
+          "sha256": "3b3135a412de089f9a89ff71fa17f8644c41ae2f2a638a40acc2d033c77444f7",
+          "size": 7812697,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__Bark009__2k.zip",
+          "sha256": "959e60cd440b5ed575fde59f2aff698c4137270e37bce4e9ec3f37eff313b0f0",
+          "size": 28856402,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__Bark009__4k.zip",
+          "sha256": "dd6ef132c73ef3ab5f35d270c8da4455ccff79541b21f4dd4a5bb7bc8decaf68",
+          "size": 99979869,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "ambientcg__Bark009__8k.zip",
+          "sha256": "39519885def1e72f6581f9549b005c7c5e36db89a1989e0cc1c452ed79e32958",
+          "size": 344507779,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/Bark009"
+    },
+    "ambientcg/Bark010": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__Bark010__1k.zip",
+          "sha256": "a7af9128020bd24fbb85a3f18e72218600a7639c0154a4c18de552609033bc05",
+          "size": 6746284,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__Bark010__2k.zip",
+          "sha256": "bffe8996eb74b87f2f5c2442199086cfa38d1e606d6bfeccfa51764bc9b31e2a",
+          "size": 25081085,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__Bark010__4k.zip",
+          "sha256": "0a9b921f491d4f592781373bf559180e9412bcdc65b7f7deb76114c4e6a002d9",
+          "size": 97644094,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "ambientcg__Bark010__8k.zip",
+          "sha256": "787eee1ad2169ada86bdff7797aae424ad25f3cda9381adc8e45e1743b3c307a",
+          "size": 440040374,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/Bark010"
     },
     "ambientcg/Bark014": {
       "credits": "ambientCG",
@@ -64,6 +244,250 @@
       "license": "CC0 1.0",
       "source_url": "https://ambientcg.com/a/Bark014"
     },
+    "ambientcg/LeafSet001": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__LeafSet001__1k.zip",
+          "sha256": "6b9a608e311c28fb599eb2abb8a0215137bf89973799fc0eac10c08bee475e98",
+          "size": 2315795,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__LeafSet001__2k.zip",
+          "sha256": "b63760a454e53988df0965d4a405f37bcf3d029d2e7d00810cf8dbfa322274bf",
+          "size": 9266230,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__LeafSet001__4k.zip",
+          "sha256": "d4a6df4e14912c8d0fb1a68be17cedacf4a409851b8c0c9481a73d1eaab770ba",
+          "size": 43329545,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "ambientcg__LeafSet001__8k.zip",
+          "sha256": "d3d3dbd861234c21cbd4f4d7348dd8209a39260f1dcdf206555d14de739e233e",
+          "size": 229979377,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "atlas",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/LeafSet001"
+    },
+    "ambientcg/LeafSet003": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__LeafSet003__1k.zip",
+          "sha256": "bb09af6daef1a78fd444c092b95de51dd99ee07d4ae1460c3a8b52636fd5715c",
+          "size": 3649370,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__LeafSet003__2k.zip",
+          "sha256": "24a6bfac070f68589f02bba49fa069a4b5337ed1f704400f7b07c68b7505dced",
+          "size": 14726920,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__LeafSet003__4k.zip",
+          "sha256": "88cd2dd88d2f5309a7899a86580d3fc589422732eae49cca226a0a0f0bea33d2",
+          "size": 72770490,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "atlas",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/LeafSet003"
+    },
+    "ambientcg/LeafSet004": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__LeafSet004__1k.zip",
+          "sha256": "881d231d9324c44073fb11def2ceeb27f4dd9b4c834890d215c888009664cf41",
+          "size": 3097367,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__LeafSet004__2k.zip",
+          "sha256": "6edbd089c4d8350d5f271921de176094fcac43a236254ef7d217ac82f9501741",
+          "size": 10878815,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__LeafSet004__4k.zip",
+          "sha256": "3b8c137604121ee9d404a1bce1fbfa04893446b0147918d6566bad4263fa63fc",
+          "size": 47790218,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "atlas",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/LeafSet004"
+    },
+    "ambientcg/LeafSet005": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__LeafSet005__1k.zip",
+          "sha256": "a243f92b16acc92ae690382bb8bc2c03b7aeeab6cdba3dcc4e44fb1ddaf753eb",
+          "size": 2269209,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__LeafSet005__2k.zip",
+          "sha256": "f724b225694ca3e2ad93198e1343fbd2895870a6d8ab81a81fc14a15774ca7c9",
+          "size": 7782595,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__LeafSet005__4k.zip",
+          "sha256": "670cc437d132783fcf76383fc9f77b7da130c11a00e1fd3f062db376f80e791e",
+          "size": 29411710,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "ambientcg__LeafSet005__8k.zip",
+          "sha256": "0cb625a39a161f0abba88e7f18c17367edd3d7575eeaa36bd7d46c7bee959516",
+          "size": 138507699,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "atlas",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/LeafSet005"
+    },
+    "ambientcg/LeafSet009": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__LeafSet009__1k.zip",
+          "sha256": "52b693b09a7d083b2b476c73b12220bf8e098452b53c6f0c9bdd995cb6eab09e",
+          "size": 4025285,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__LeafSet009__2k.zip",
+          "sha256": "41215b779119405d44a91d2a78f1d92f7f8cdb64ce507d58a6c3bf7939d2b483",
+          "size": 14408600,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__LeafSet009__4k.zip",
+          "sha256": "f27f0a2d1957e7dc8181a360984a0846facc15443d161b579bbae557ed3458fe",
+          "size": 58483308,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "ambientcg__LeafSet009__8k.zip",
+          "sha256": "f932aeadd0d50dd7dd60b4f59e4c9881ac1c4785fe3484d8108bd92e1c830335",
+          "size": 299048108,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "atlas",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/LeafSet009"
+    },
+    "ambientcg/LeafSet013": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__LeafSet013__1k.zip",
+          "sha256": "08f8a694c98444aa0eeb6e4e73369f8e5dd0a4d8379bdba771f2acf8e7a3f808",
+          "size": 1253019,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__LeafSet013__2k.zip",
+          "sha256": "e56eac813049a5ac400c704a1fe5a444a7765755784c309360ad2cccd20b997f",
+          "size": 4457361,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__LeafSet013__4k.zip",
+          "sha256": "c8d55f67f30834a929be5ac122c3a507aac34e4576480269e2529245bba5a615",
+          "size": 17060190,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "ambientcg__LeafSet013__8k.zip",
+          "sha256": "d9a1c717e1830a08454bf786ab38a8f7802189cd61e9792a09c0ef54bac6535d",
+          "size": 59992266,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "atlas",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/LeafSet013"
+    },
+    "ambientcg/LeafSet014": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__LeafSet014__1k.zip",
+          "sha256": "98c017942a4821cd4c52aefaa0fb85498e563cb845e78d5989f297eebdd20cbc",
+          "size": 2856424,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__LeafSet014__2k.zip",
+          "sha256": "44e3f1c6eaa80c95b806789f08b08c7087818634b656e88e0fdba33c5879bd91",
+          "size": 10135634,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__LeafSet014__4k.zip",
+          "sha256": "c4436e0ed7dc6046b833bfad47b8c3921bbcc60029912e52a696610e31b7c2ad",
+          "size": 34846266,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "ambientcg__LeafSet014__8k.zip",
+          "sha256": "f437e822647fe2c1703caad4af5b417849aa7f9abb13bb1338de7e863e97df71",
+          "size": 112945006,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "atlas",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/LeafSet014"
+    },
+    "ambientcg/LeafSet016": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__LeafSet016__1k.zip",
+          "sha256": "c27cee6ba16afdf681aae876af2113e5e6628b68028d6a01d280d071b0cb71fd",
+          "size": 3168405,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__LeafSet016__2k.zip",
+          "sha256": "246e5b8f338e62cb67074a30b9eba9565ef262db7d88f647cad86ebd1e22f6bd",
+          "size": 11648808,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__LeafSet016__4k.zip",
+          "sha256": "114477847fdaf4551016fbcd966ed5ca37d707e22282555d26224926de2577b8",
+          "size": 48352210,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "ambientcg__LeafSet016__8k.zip",
+          "sha256": "a84397a179f1680854ee762408166b3da0e96d3a52f3482706f296fb1fc75b4a",
+          "size": 209568846,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "atlas",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/LeafSet016"
+    },
     "ambientcg/LeafSet019": {
       "credits": "ambientCG",
       "files": {
@@ -96,6 +520,102 @@
       "license": "CC0 1.0",
       "source_url": "https://ambientcg.com/a/LeafSet019"
     },
+    "ambientcg/LeafSet022": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__LeafSet022__1k.zip",
+          "sha256": "454128ad2a4b48256f8402fb6fede600ad5af89a1f4981dab47874ec10baf3b1",
+          "size": 3328739,
+          "tag": "pack-mediterranean"
+        },
+        "2k": {
+          "name": "ambientcg__LeafSet022__2k.zip",
+          "sha256": "c204ed31fd2884cf951969929ccdd9ac43b26de0796d35fe3655adfed7eb2afb",
+          "size": 10148906,
+          "tag": "pack-mediterranean"
+        },
+        "4k": {
+          "name": "ambientcg__LeafSet022__4k.zip",
+          "sha256": "2898ae5b2dedc9510675ff172fc5879cb4f92117948a2ca8d09d954c1718ae86",
+          "size": 32290425,
+          "tag": "pack-mediterranean"
+        },
+        "8k": {
+          "name": "ambientcg__LeafSet022__8k.zip",
+          "sha256": "14ae7fb56e09c74088d34a752c695054c4a322a0bbabadec77783e6fcf690543",
+          "size": 109662376,
+          "tag": "pack-mediterranean"
+        }
+      },
+      "kind": "atlas",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/LeafSet022"
+    },
+    "ambientcg/LeafSet023": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__LeafSet023__1k.zip",
+          "sha256": "45fac93d6f16d03eaa959524522f62d7866ef706f959db419e06a8533dca88cb",
+          "size": 4749260,
+          "tag": "pack-mediterranean"
+        },
+        "2k": {
+          "name": "ambientcg__LeafSet023__2k.zip",
+          "sha256": "b979dc15cb892b15effad90e9012704c7912d81c9c352fd8d97aea8ede23202e",
+          "size": 16431300,
+          "tag": "pack-mediterranean"
+        },
+        "4k": {
+          "name": "ambientcg__LeafSet023__4k.zip",
+          "sha256": "13bd1c124589a65ee59b2f7cbbbd30a4d645a83beca07f8263f53c8955c8f142",
+          "size": 54247958,
+          "tag": "pack-mediterranean"
+        },
+        "8k": {
+          "name": "ambientcg__LeafSet023__8k.zip",
+          "sha256": "04bc64a27c28ec714e71bb673cf72b5b199589b89207519b58174cfe8733e70d",
+          "size": 178618744,
+          "tag": "pack-mediterranean"
+        }
+      },
+      "kind": "atlas",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/LeafSet023"
+    },
+    "ambientcg/LeafSet024": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__LeafSet024__1k.zip",
+          "sha256": "5c41339b6563e0ec020ee6df230a0a5f7352f4fb238f22a3fba2b942727a8c97",
+          "size": 3787011,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "ambientcg__LeafSet024__2k.zip",
+          "sha256": "c678d96d26043afe94c48d349c0f21fcbec040a8f7d866e13138a837f7bc3c77",
+          "size": 14187497,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "ambientcg__LeafSet024__4k.zip",
+          "sha256": "688d628f09fc6ab4e396944ccf41ac7cf3b05d58cef9169d57929bf6bda5b69d",
+          "size": 51643861,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "ambientcg__LeafSet024__8k.zip",
+          "sha256": "e97d702fd176f094847f2c1e413a79fdcc20f1da1ea829915469b2128c954850",
+          "size": 173497820,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "atlas",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/LeafSet024"
+    },
     "ambientcg/LeafSet027": {
       "credits": "ambientCG",
       "files": {
@@ -127,6 +647,70 @@
       "kind": "atlas",
       "license": "CC0 1.0",
       "source_url": "https://ambientcg.com/a/LeafSet027"
+    },
+    "ambientcg/LeafSet029": {
+      "credits": "ambientCG",
+      "files": {
+        "1k": {
+          "name": "ambientcg__LeafSet029__1k.zip",
+          "sha256": "355d79cbd80ac5b992bcc6c5d67e609ff6ec77187ae4cf3be413b6c980d21a55",
+          "size": 3011362,
+          "tag": "pack-mediterranean"
+        },
+        "2k": {
+          "name": "ambientcg__LeafSet029__2k.zip",
+          "sha256": "7ec96db4eb0d902e529366df0ed6de89c59a66dc9adeaa7decf75adf13463041",
+          "size": 9108724,
+          "tag": "pack-mediterranean"
+        },
+        "4k": {
+          "name": "ambientcg__LeafSet029__4k.zip",
+          "sha256": "1e42fe221d38dbf7627af7e40d9792df09a664e73ffaf565cc90e174fcb46f8b",
+          "size": 27935699,
+          "tag": "pack-mediterranean"
+        },
+        "8k": {
+          "name": "ambientcg__LeafSet029__8k.zip",
+          "sha256": "accbc1e76cd65a0d5fcb2c8aa7588aac94cce7490a997d6c08c73a33c19c7580",
+          "size": 85967665,
+          "tag": "pack-mediterranean"
+        }
+      },
+      "kind": "atlas",
+      "license": "CC0 1.0",
+      "source_url": "https://ambientcg.com/a/LeafSet029"
+    },
+    "polyhaven/bark_bluegum": {
+      "credits": "Dimitrios Savva",
+      "files": {
+        "1k": {
+          "name": "polyhaven__bark_bluegum__1k.zip",
+          "sha256": "fd4a0631d21446714f866ce4b8f317a99150eec56be4f752878de93073b9b8b1",
+          "size": 3107603,
+          "tag": "pack-mediterranean"
+        },
+        "2k": {
+          "name": "polyhaven__bark_bluegum__2k.zip",
+          "sha256": "b505b359f234bada0b08187b9697a3648dd16914f95244be43d5153b6e12711a",
+          "size": 12238116,
+          "tag": "pack-mediterranean"
+        },
+        "4k": {
+          "name": "polyhaven__bark_bluegum__4k.zip",
+          "sha256": "1a411db3a07ac0f82ee9c1594ef551407ef04966e00138e488c1c550c9bbd2f7",
+          "size": 46745635,
+          "tag": "pack-mediterranean"
+        },
+        "8k": {
+          "name": "polyhaven__bark_bluegum__8k.zip",
+          "sha256": "a95eb1c9ad2aade56768f0602d82615677ef0aa27ffc61bb960a1411df2915a6",
+          "size": 171334683,
+          "tag": "pack-mediterranean"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/bark_bluegum"
     },
     "polyhaven/bark_brown_01": {
       "credits": "Rob Tuytel",
@@ -335,6 +919,38 @@
       ],
       "source_url": "https://polyhaven.com/a/chinese_cedar_bark"
     },
+    "polyhaven/chinese_hackberry_bark": {
+      "credits": "Charlotte Baglioni",
+      "files": {
+        "1k": {
+          "name": "polyhaven__chinese_hackberry_bark__1k.zip",
+          "sha256": "5d8bffec07fd0d09a9fe01f21f8fd962e20125f28f1b82a43a877ef23d2230cb",
+          "size": 5365342,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "polyhaven__chinese_hackberry_bark__2k.zip",
+          "sha256": "521039c0e290f219922ee0b222d11a0e755d74f018611b41f9c493f76bceec4c",
+          "size": 20168677,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "polyhaven__chinese_hackberry_bark__4k.zip",
+          "sha256": "dce44dd02267c9b12498a07b21c4eb46e6506fbf38782547a048796e5f6c768d",
+          "size": 71476091,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "polyhaven__chinese_hackberry_bark__8k.zip",
+          "sha256": "591382fb982baa1771a9c8c2f66bb811036651e10e6382cd18374416484663c2",
+          "size": 228465328,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/chinese_hackberry_bark"
+    },
     "polyhaven/fern_02": {
       "credits": "Rob Tuytel, Rico Cilliers",
       "files": {
@@ -366,6 +982,38 @@
       "kind": "plant",
       "license": "CC0 1.0",
       "source_url": "https://polyhaven.com/a/fern_02"
+    },
+    "polyhaven/fever_tree_bark": {
+      "credits": "Dimitrios Savva",
+      "files": {
+        "1k": {
+          "name": "polyhaven__fever_tree_bark__1k.zip",
+          "sha256": "85d6d60b1ee85781dceb397f3615122514dc48acade9ecf1ba9f0aac71f81a66",
+          "size": 2953128,
+          "tag": "pack-temperate"
+        },
+        "2k": {
+          "name": "polyhaven__fever_tree_bark__2k.zip",
+          "sha256": "61b8f1f47bc16671c7b848658d5a52f4c3f1ba1e7e4ef8b8fac1f2ca6e82bd7b",
+          "size": 11885753,
+          "tag": "pack-temperate"
+        },
+        "4k": {
+          "name": "polyhaven__fever_tree_bark__4k.zip",
+          "sha256": "94502453f3001a6dcf6c56572e09a8c28f53f07ab153c0d8ed9fee43b0e039a1",
+          "size": 46198378,
+          "tag": "pack-temperate"
+        },
+        "8k": {
+          "name": "polyhaven__fever_tree_bark__8k.zip",
+          "sha256": "31066a6d9d4fc1ec720e19d20c035ad2e4e532ca14d39ea121a986f790919105",
+          "size": 167206876,
+          "tag": "pack-temperate"
+        }
+      },
+      "kind": "bark",
+      "license": "CC0 1.0",
+      "source_url": "https://polyhaven.com/a/fever_tree_bark"
     },
     "polyhaven/fir_sapling": {
       "credits": "Rob Tuytel, Rico Cilliers",

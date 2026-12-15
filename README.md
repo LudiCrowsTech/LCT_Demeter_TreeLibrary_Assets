@@ -36,45 +36,30 @@ LCT Tree Library. No endorsement by these sources is implied.
 
 | Asset | Source | Kind | Author / credit | License |
 | --- | --- | --- | --- | --- |
+| [Bark001](https://ambientcg.com/a/Bark001) | ambientCG | bark | ambientCG | CC0 |
+| [Bark002](https://ambientcg.com/a/Bark002) | ambientCG | bark | ambientCG | CC0 |
+| [Bark004](https://ambientcg.com/a/Bark004) | ambientCG | bark | ambientCG | CC0 |
 | [Bark005](https://ambientcg.com/a/Bark005) | ambientCG | bark | ambientCG | CC0 |
-| [Bark014](https://ambientcg.com/a/Bark014) | ambientCG | bark | ambientCG | CC0 |
-| [LeafSet019](https://ambientcg.com/a/LeafSet019) | ambientCG | atlas | ambientCG | CC0 |
-| [LeafSet027](https://ambientcg.com/a/LeafSet027) | ambientCG | atlas | ambientCG | CC0 |
+| [Bark006](https://ambientcg.com/a/Bark006) | ambientCG | bark | ambientCG | CC0 |
+| [Bark009](https://ambientcg.com/a/Bark009) | ambientCG | bark | ambientCG | CC0 |
+| [Bark010](https://ambientcg.com/a/Bark010) | ambientCG | bark | ambientCG | CC0 |
+| [LeafSet001](https://ambientcg.com/a/LeafSet001) | ambientCG | atlas | ambientCG | CC0 |
+| [LeafSet003](https://ambientcg.com/a/LeafSet003) | ambientCG | atlas | ambientCG | CC0 |
+| [LeafSet004](https://ambientcg.com/a/LeafSet004) | ambientCG | atlas | ambientCG | CC0 |
+| [LeafSet005](https://ambientcg.com/a/LeafSet005) | ambientCG | atlas | ambientCG | CC0 |
+| [LeafSet009](https://ambientcg.com/a/LeafSet009) | ambientCG | atlas | ambientCG | CC0 |
+| [LeafSet013](https://ambientcg.com/a/LeafSet013) | ambientCG | atlas | ambientCG | CC0 |
+| [LeafSet014](https://ambientcg.com/a/LeafSet014) | ambientCG | atlas | ambientCG | CC0 |
+| [LeafSet016](https://ambientcg.com/a/LeafSet016) | ambientCG | atlas | ambientCG | CC0 |
+| [LeafSet022](https://ambientcg.com/a/LeafSet022) | ambientCG | atlas | ambientCG | CC0 |
+| [LeafSet023](https://ambientcg.com/a/LeafSet023) | ambientCG | atlas | ambientCG | CC0 |
+| [LeafSet024](https://ambientcg.com/a/LeafSet024) | ambientCG | atlas | ambientCG | CC0 |
+| [LeafSet029](https://ambientcg.com/a/LeafSet029) | ambientCG | atlas | ambientCG | CC0 |
+| [bark_bluegum](https://polyhaven.com/a/bark_bluegum) | Poly Haven | bark | Dimitrios Savva | CC0 |
 | [bark_brown_01](https://polyhaven.com/a/bark_brown_01) | Poly Haven | bark | Rob Tuytel | CC0 |
-| [bark_brown_02](https://polyhaven.com/a/bark_brown_02) | Poly Haven | bark | Rob Tuytel | CC0 |
-| [bark_platanus](https://polyhaven.com/a/bark_platanus) | Poly Haven | bark | Dimitrios Savva | CC0 |
-| [bark_willow](https://polyhaven.com/a/bark_willow) | Poly Haven | bark | Dario Barresi, Dimitrios Savva | CC0 |
-| [bark_willow_02](https://polyhaven.com/a/bark_willow_02) | Poly Haven | bark | Charlotte Baglioni | CC0 |
-| [chinese_cedar_bark](https://polyhaven.com/a/chinese_cedar_bark) | Poly Haven | bark | Charlotte Baglioni | CC0 |
-| [fern_02](https://polyhaven.com/a/fern_02) | Poly Haven | plant | Rob Tuytel, Rico Cilliers | CC0 |
-| [fir_sapling](https://polyhaven.com/a/fir_sapling) | Poly Haven | plant | Rob Tuytel, Rico Cilliers | CC0 |
-| [fir_tree_01](https://polyhaven.com/a/fir_tree_01) | Poly Haven | plant | Rob Tuytel, Rico Cilliers | CC0 |
-| [island_tree_01](https://polyhaven.com/a/island_tree_01) | Poly Haven | plant | Rob Tuytel, Rico Cilliers | CC0 |
-| [jacaranda_tree](https://polyhaven.com/a/jacaranda_tree) | Poly Haven | plant | Rob Tuytel, Rico Cilliers | CC0 |
-| [japanese_camphor_bark](https://polyhaven.com/a/japanese_camphor_bark) | Poly Haven | bark | Charlotte Baglioni | CC0 |
-| [japanese_cedar_bark](https://polyhaven.com/a/japanese_cedar_bark) | Poly Haven | bark | Charlotte Baglioni | CC0 |
-| [japanese_hackberry_bark](https://polyhaven.com/a/japanese_hackberry_bark) | Poly Haven | bark | Charlotte Baglioni | CC0 |
-| [japanese_sycamore](https://polyhaven.com/a/japanese_sycamore) | Poly Haven | bark | Charlotte Baglioni | CC0 |
-| [japanese_zelkova_bark](https://polyhaven.com/a/japanese_zelkova_bark) | Poly Haven | bark | Charlotte Baglioni | CC0 |
-| [jolcham_oak_bark_01](https://polyhaven.com/a/jolcham_oak_bark_01) | Poly Haven | bark | Charlotte Baglioni | CC0 |
-| [knotted_pine_bark](https://polyhaven.com/a/knotted_pine_bark) | Poly Haven | bark | Dimitrios Savva | CC0 |
-| [metasequoia_bark](https://polyhaven.com/a/metasequoia_bark) | Poly Haven | bark | Charlotte Baglioni | CC0 |
-| [oak_veneer_02](https://polyhaven.com/a/oak_veneer_02) | Poly Haven | wood | Jenelle van Heerden | CC0 |
-| [pachira_aquatica_01](https://polyhaven.com/a/pachira_aquatica_01) | Poly Haven | plant | Rob Tuytel, Rico Cilliers | CC0 |
-| [palm_tree_bark](https://polyhaven.com/a/palm_tree_bark) | Poly Haven | bark | Dimitrios Savva, Rico Cilliers | CC0 |
-| [pine_bark](https://polyhaven.com/a/pine_bark) | Poly Haven | bark | Dimitrios Savva | CC0 |
+| [chinese_hackberry_bark](https://polyhaven.com/a/chinese_hackberry_bark) | Poly Haven | bark | Charlotte Baglioni | CC0 |
+| [fever_tree_bark](https://polyhaven.com/a/fever_tree_bark) | Poly Haven | bark | Dimitrios Savva | CC0 |
 | [pine_sapling_medium](https://polyhaven.com/a/pine_sapling_medium) | Poly Haven | plant | Rob Tuytel, Rico Cilliers | CC0 |
-| [pine_sapling_small](https://polyhaven.com/a/pine_sapling_small) | Poly Haven | plant | Rob Tuytel, Rico Cilliers | CC0 |
-| [pine_tree_01](https://polyhaven.com/a/pine_tree_01) | Poly Haven | plant | Rob Tuytel, Rico Cilliers | CC0 |
-| [rough_wood](https://polyhaven.com/a/rough_wood) | Poly Haven | wood | Rob Tuytel | CC0 |
-| [sakura_bark](https://polyhaven.com/a/sakura_bark) | Poly Haven | bark | Charlotte Baglioni | CC0 |
-| [shrub_01](https://polyhaven.com/a/shrub_01) | Poly Haven | plant | Rico Cilliers | CC0 |
-| [shrub_02](https://polyhaven.com/a/shrub_02) | Poly Haven | plant | Rico Cilliers | CC0 |
-| [shrub_04](https://polyhaven.com/a/shrub_04) | Poly Haven | plant | Rico Cilliers | CC0 |
-| [snow_02](https://polyhaven.com/a/snow_02) | Poly Haven | snow | Rob Tuytel | CC0 |
-| [tree_bark_03](https://polyhaven.com/a/tree_bark_03) | Poly Haven | bark | Rob Tuytel | CC0 |
-| [tree_small_02](https://polyhaven.com/a/tree_small_02) | Poly Haven | plant | Rico Cilliers | CC0 |
-| [trident_maple_bark](https://polyhaven.com/a/trident_maple_bark) | Poly Haven | bark | Charlotte Baglioni | CC0 |
 | [wood_0027](https://www.texturecan.com/details/221/) | TextureCan | bark | TextureCan | CC0 |
 
 <!-- ASSETS:END -->
